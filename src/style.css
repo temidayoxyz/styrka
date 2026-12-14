@@ -12,7 +12,7 @@
   --rule: #CDD1D5;
   --rule-dark: #2E3238;
   --display: 'Anton', 'Arial Narrow', sans-serif;
-  --sans: 'Manrope', 'Helvetica Neue', sans-serif;
+  --sans: 'Rubik', 'Helvetica Neue', sans-serif;
   --max: 1240px;
   --pad: clamp(1.5rem, 4vw, 3.5rem);
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -72,10 +72,9 @@ ul { list-style: none; }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--lime);
   margin-bottom: 1rem;
 }
@@ -117,7 +116,6 @@ ul { list-style: none; }
   font-family: var(--display);
   font-size: 1.5rem;
   letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: var(--paper);
 }
 
@@ -139,7 +137,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: #A8ADB3;
   transition: color 0.2s var(--ease);
   position: relative;
@@ -269,7 +266,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to top, rgba(14, 15, 17, 0.95) 0%, rgba(14, 15, 17, 0.35) 55%, rgba(14, 15, 17, 0.5) 100%);
+  background: rgba(14,15,17,0.78);
 }
 
 .hero-copy {
@@ -283,15 +280,12 @@ ul { list-style: none; }
   font-size: clamp(3rem, 8.5vw, 6.5rem);
   line-height: 0.95;
   letter-spacing: 0.01em;
-  text-transform: uppercase;
   color: var(--paper);
   max-width: 12ch;
 }
 
 .hero-copy h1 em {
-  font-style: normal;
-  color: var(--lime);
-}
+  font-style: italic; font-family: var(--display); }
 
 .hero-copy .lede {
   color: #C6CACD;
@@ -313,9 +307,8 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.9rem 1.9rem;
-  transition: all 0.2s var(--ease);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-solid {
@@ -350,13 +343,11 @@ ul { list-style: none; }
 .marquee-track {
   display: flex;
   white-space: nowrap;
-  animation: marquee 22s linear infinite;
 }
 
 .marquee-track span {
   font-family: var(--display);
   font-weight: 400;
-  text-transform: uppercase;
   font-size: 1.6rem;
   letter-spacing: 0.04em;
   color: var(--ink);
@@ -375,7 +366,7 @@ ul { list-style: none; }
 /* ── Sections ── */
 
 .section { padding: clamp(4rem, 8vw, 7rem) 0; }
-.section-dark { background: var(--coal-deep); border-top: 1px solid var(--rule-dark); border-bottom: 1px solid var(--rule-dark); }
+.section-dark { background: var(--coal-deep); }
 .section-lime { background: var(--lime); color: var(--ink); }
 
 .section-head { margin-bottom: clamp(2.5rem, 5vw, 4rem); max-width: 640px; }
@@ -386,7 +377,6 @@ ul { list-style: none; }
   font-size: clamp(2.2rem, 5vw, 3.6rem);
   line-height: 1;
   letter-spacing: 0.01em;
-  text-transform: uppercase;
   color: var(--paper);
   margin-bottom: 1rem;
 }
@@ -406,7 +396,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--lime);
   border-bottom: 2px solid var(--lime);
   padding-bottom: 2px;
@@ -436,7 +425,7 @@ ul { list-style: none; }
 }
 
 .approach-no {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
   color: var(--lime);
@@ -446,7 +435,6 @@ ul { list-style: none; }
   font-family: var(--display);
   font-weight: 400;
   font-size: 1.5rem;
-  text-transform: uppercase;
   color: var(--paper);
 }
 
@@ -494,15 +482,13 @@ ul { list-style: none; }
   font-family: var(--display);
   font-weight: 400;
   font-size: 1.3rem;
-  text-transform: uppercase;
   color: var(--paper);
 }
 
 .coach-role {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--lime);
 }
 
@@ -573,7 +559,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(to right, rgba(14, 15, 17, 0.94) 0%, rgba(14, 15, 17, 0.55) 60%, rgba(14, 15, 17, 0.3) 100%);
+  background: rgba(14,15,17,0.78);
 }
 
 .band-copy {
@@ -588,7 +574,6 @@ ul { list-style: none; }
   font-weight: 400;
   font-size: clamp(2.2rem, 5vw, 3.8rem);
   line-height: 1;
-  text-transform: uppercase;
   margin-bottom: 1rem;
   color: var(--paper);
 }
@@ -621,7 +606,6 @@ ul { list-style: none; }
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #4A560E;
 }
 
@@ -640,7 +624,6 @@ ul { list-style: none; }
   font-weight: 400;
   font-size: clamp(2.4rem, 5vw, 3.8rem);
   line-height: 1;
-  text-transform: uppercase;
   color: var(--paper);
   margin-bottom: 0.75rem;
 }
@@ -675,7 +658,6 @@ ul { list-style: none; }
   font-family: var(--display);
   font-weight: 400;
   font-size: 1.5rem;
-  text-transform: uppercase;
   color: var(--paper);
 }
 
@@ -688,10 +670,9 @@ ul { list-style: none; }
 }
 
 .footer-col h4 {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #8A909A;
   margin-bottom: 1.1rem;
 }
@@ -749,7 +730,7 @@ ul { list-style: none; }
 .rv {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
 .rv.in { opacity: 1; transform: none; }
@@ -762,7 +743,6 @@ ul { list-style: none; }
 
 .page-hero {
   padding: calc(66px + clamp(3rem, 6vw, 5rem)) 0 clamp(2rem, 4vw, 3rem);
-  border-bottom: 1px solid var(--rule-dark);
 }
 
 .page-hero h1 {
@@ -770,7 +750,6 @@ ul { list-style: none; }
   font-weight: 400;
   font-size: clamp(2.4rem, 6vw, 4.2rem);
   line-height: 1;
-  text-transform: uppercase;
   color: var(--paper);
   margin-bottom: 1rem;
   max-width: 16ch;
@@ -804,7 +783,6 @@ ul { list-style: none; }
   font-family: var(--display);
   font-weight: 400;
   font-size: 1.4rem;
-  text-transform: uppercase;
   color: var(--paper);
   margin-bottom: 0.25rem;
 }
@@ -856,16 +834,14 @@ ul { list-style: none; }
   font-family: var(--display);
   font-weight: 400;
   font-size: 1.4rem;
-  text-transform: uppercase;
   color: var(--paper);
   margin-bottom: 0.2rem;
 }
 
 .coach-row .role {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--lime);
   margin-bottom: 0.3rem;
 }
@@ -877,10 +853,9 @@ ul { list-style: none; }
 }
 
 .coach-row .exp {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: #8A909A;
   white-space: nowrap;
 }
@@ -912,10 +887,9 @@ ul { list-style: none; }
 }
 
 .contact-info dt {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: #8A909A;
 }
 
@@ -936,10 +910,9 @@ ul { list-style: none; }
 
 .contact-form label {
   display: block;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: #8A909A;
   margin-bottom: 0.45rem;
 }
@@ -959,7 +932,7 @@ ul { list-style: none; }
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--lime);
 }
 

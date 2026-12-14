@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Styrka Styrkestudio AB · Göteborg</span>
+      <span class="footer-copy">© 2026 Styrka Styrkestudio AB, Göteborg</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/styrka" target="_blank" rel="noopener noreferrer" aria-label="Styrka on GitHub">
         ${GH_ICON} temidayoxyz/styrka
       </a>
