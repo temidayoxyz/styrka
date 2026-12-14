@@ -9,10 +9,10 @@ Styrka is a fictional strength studio in Majorna, Gothenburg, treating lifting a
 ## Design Direction
 
 - **Visual style**: High-energy industrial — charcoal, electric lime, bold condensed type
-- **Typography**: Anton (heavy display) + Manrope (body)
+- **Typography**: Anton (heavy display) + Rubik (body)
 - **Palette**: Coal `#16181B`, Paper `#E8EAEC`, Lime `#C8F135`
 - **Imagery**: Photography-led — barbells, kettlebells, chalk (Pexels, stored locally)
-- **Motion**: Marquee band, scroll reveals, hover zooms
+- **Motion**: Static lime band, scroll reveals, hover zooms
 - **Architecture**: Multi-page — home (8 sections), training, coaches, contact
 
 ## Stack
